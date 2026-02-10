@@ -1,0 +1,77 @@
+{
+  "book_id": "soviet-dissident-stream-of-consciousness-local-universal",
+  "title": "The Hum in the Walls of Leningrad",
+  "tagline": "In a city of stone and silence, one man's private thoughts become a dangerous act of rebellion against the universal lie.",
+  "target_words": 77731,
+  "actual_words": 77731,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Betrayal of Appearances",
+    "The Weight of Interiority",
+    "Silence as Defiance and Complicity",
+    "The Claustrophobia of the Local"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "The Light, A Collaborator",
+      "words": 6477
+    },
+    {
+      "ch": 2,
+      "title": "The Percussive Defiance of Night",
+      "words": 6477
+    },
+    {
+      "ch": 3,
+      "title": "A Prescribed Walk in Grey",
+      "words": 6477
+    },
+    {
+      "ch": 4,
+      "title": "The Silence After a Whisper",
+      "words": 6477
+    },
+    {
+      "ch": 5,
+      "title": "Subjects and Objects",
+      "words": 6477
+    },
+    {
+      "ch": 6,
+      "title": "Composing the Aftermath",
+      "words": 6477
+    },
+    {
+      "ch": 7,
+      "title": "The Lie of the Green Light",
+      "words": 6477
+    },
+    {
+      "ch": 8,
+      "title": "A Whisper with a Taste",
+      "words": 6477
+    },
+    {
+      "ch": 9,
+      "title": "The Hum in the Walls",
+      "words": 6477
+    },
+    {
+      "ch": 10,
+      "title": "A Summons of Bleached Authority",
+      "words": 6477
+    },
+    {
+      "ch": 11,
+      "title": "The Provocation of Blank Paper",
+      "words": 6477
+    },
+    {
+      "ch": 12,
+      "title": "The Honest Light of Tomsk",
+      "words": 6477
+    }
+  ]
+}
